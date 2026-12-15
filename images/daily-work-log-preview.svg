@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="appBg" x1="0" y1="0" x2="960" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#161f30" />
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Browser Window Frame -->
+  <rect width="960" height="560" rx="16" fill="url(#appBg)" />
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" rx="15.25" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Browser Top Bar -->
+  <rect width="960" height="42" rx="16" fill="#0f172a" />
+  <rect y="28" width="960" height="14" fill="#0f172a" />
+  <line x1="0" y1="42" x2="960" y2="42" stroke="#1e293b" stroke-width="1" />
+  <circle cx="24" cy="21" r="5.5" fill="#ef4444" fill-opacity="0.85" />
+  <circle cx="42" cy="21" r="5.5" fill="#f59e0b" fill-opacity="0.85" />
+  <circle cx="60" cy="21" r="5.5" fill="#10b981" fill-opacity="0.85" />
+  <rect x="280" y="10" width="400" height="22" rx="6" fill="#1e293b" />
+  <text x="480" y="25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">daily-work-log-system / dashboard</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="42" width="196" height="518" fill="#0f172a" />
+  <line x1="196" y1="42" x2="196" y2="560" stroke="#1e293b" stroke-width="1" />
+  <rect x="20" y="64" width="28" height="28" rx="8" fill="url(#btnGrad)" />
+  <text x="58" y="83" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">WorkLog</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="16" y="114" width="164" height="34" rx="8" fill="#6366f1" fill-opacity="0.18" stroke="#6366f1" stroke-opacity="0.35" />
+  <text x="34" y="135" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#a5b4fc">Dashboard Overview</text>
+  <text x="34" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Employee Management</text>
+  <text x="34" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Add Daily Work</text>
+  <text x="34" y="240" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Work Records</text>
+  <text x="34" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Task Tracking</text>
+  <text x="34" y="308" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Work Reports</text>
+
+  <!-- Stack Pill in Sidebar -->
+  <rect x="16" y="476" width="164" height="62" rx="10" fill="#1e293b" fill-opacity="0.65" />
+  <text x="28" y="498" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">STACK ARCHITECTURE</text>
+  <text x="28" y="518" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#cbd5e1">Node.js · Express · MySQL</text>
+
+  <!-- Main Header -->
+  <text x="224" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Daily Work Log System</text>
+  <text x="224" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Employee activity monitoring, task status tracking, and reporting</text>
+  <rect x="782" y="64" width="150" height="34" rx="8" fill="url(#btnGrad)" />
+  <text x="857" y="85" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#ffffff">+ Log Daily Work</text>
+
+  <!-- KPI Cards Row -->
+  <rect x="224" y="124" width="166" height="84" rx="12" fill="url(#cardGrad)" stroke="#334155" />
+  <text x="240" y="148" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">ACTIVE EMPLOYEES</text>
+  <text x="240" y="182" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">24</text>
+  <rect x="330" y="166" width="46" height="20" rx="10" fill="#10b981" fill-opacity="0.18" />
+  <text x="353" y="180" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#34d399">Active</text>
+
+  <rect x="406" y="124" width="166" height="84" rx="12" fill="url(#cardGrad)" stroke="#334155" />
+  <text x="422" y="148" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">HOURS LOGGED</text>
+  <text x="422" y="182" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">186.5h</text>
+  <text x="515" y="180" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">Weekly</text>
+
+  <rect x="588" y="124" width="166" height="84" rx="12" fill="url(#cardGrad)" stroke="#334155" />
+  <text x="604" y="148" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">COMPLETED TASKS</text>
+  <text x="604" y="182" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">42</text>
+  <text x="692" y="180" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a5b4fc">Tracked</text>
+
+  <rect x="770" y="124" width="162" height="84" rx="12" fill="url(#cardGrad)" stroke="#334155" />
+  <text x="786" y="148" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">REPORTS READY</text>
+  <text x="786" y="182" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">12</text>
+  <text x="874" y="180" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fbbf24">Export</text>
+
+  <!-- Work Records Table Card -->
+  <rect x="224" y="226" width="708" height="310" rx="12" fill="#0f172a" stroke="#1e293b" />
+  <text x="244" y="254" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="600" fill="#f8fafc">Recent Work Records</text>
+  <rect x="812" y="238" width="102" height="26" rx="6" fill="#1e293b" />
+  <text x="863" y="255" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#cbd5e1">Generate Report</text>
+
+  <!-- Table Header -->
+  <rect x="240" y="274" width="676" height="32" rx="6" fill="#1e293b" fill-opacity="0.7" />
+  <text x="256" y="294" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94a3b8">EMPLOYEE</text>
+  <text x="410" y="294" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94a3b8">TASK SUMMARY</text>
+  <text x="670" y="294" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94a3b8">HOURS</text>
+  <text x="770" y="294" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94a3b8">STATUS</text>
+
+  <!-- Row 1 -->
+  <line x1="240" y1="354" x2="916" y2="354" stroke="#1e293b" />
+  <text x="256" y="334" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">EMP-101 · Arun K</text>
+  <text x="410" y="334" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#cbd5e1">REST API Endpoints &amp; Validation</text>
+  <text x="670" y="334" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e2e8f0">7.5 hrs</text>
+  <rect x="770" y="319" width="84" height="22" rx="11" fill="#10b981" fill-opacity="0.16" />
+  <text x="812" y="334" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#34d399">Completed</text>
+
+  <!-- Row 2 -->
+  <line x1="240" y1="404" x2="916" y2="404" stroke="#1e293b" />
+  <text x="256" y="384" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">EMP-104 · Priya R</text>
+  <text x="410" y="384" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#cbd5e1">MySQL Schema &amp; Query Optimization</text>
+  <text x="670" y="384" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e2e8f0">6.0 hrs</text>
+  <rect x="770" y="369" width="84" height="22" rx="11" fill="#38bdf8" fill-opacity="0.16" />
+  <text x="812" y="384" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#38bdf8">In Progress</text>
+
+  <!-- Row 3 -->
+  <line x1="240" y1="454" x2="916" y2="454" stroke="#1e293b" />
+  <text x="256" y="434" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">EMP-108 · Karthik S</text>
+  <text x="410" y="434" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#cbd5e1">Dashboard Statistics &amp; Filters</text>
+  <text x="670" y="434" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e2e8f0">8.0 hrs</text>
+  <rect x="770" y="419" width="84" height="22" rx="11" fill="#10b981" fill-opacity="0.16" />
+  <text x="812" y="434" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#34d399">Completed</text>
+
+  <!-- Row 4 -->
+  <text x="256" y="484" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">EMP-112 · Divya M</text>
+  <text x="410" y="484" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#cbd5e1">Weekly Work Report Export Module</text>
+  <text x="670" y="484" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e2e8f0">5.5 hrs</text>
+  <rect x="770" y="469" width="84" height="22" rx="11" fill="#f59e0b" fill-opacity="0.16" />
+  <text x="812" y="484" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#fbbf24">Pending</text>
+</svg>
