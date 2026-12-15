@@ -1,0 +1,28 @@
+{
+  "name": "sai-sachin-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal developer portfolio website for Sai Sachin M - Aspiring Software Developer & AI/ML Enthusiast",
+  "type": "module",
+  "homepage": "https://Saisachin7.github.io",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "gh-pages": "^6.2.0",
+    "sass": "^1.83.0",
+    "vite": "^6.0.6"
+  }
+}
